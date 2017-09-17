@@ -4,6 +4,11 @@
 
 * github workflow 向けのデスクトップクライアント
 
+## [hub · the command-line wrapper for git](https://hub.github.com/)
+
+* git + hub = github
+* git と github を便利に使えるCLIツール
+
 ## [GitHub Pages Basics](https://help.github.com/categories/github-pages-basics/)
 
 * リポジトリルートの docs フォルダ以下を Web ページとしてホスティングしてくれます
