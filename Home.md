@@ -2,7 +2,8 @@
 
 ## About
 
-* Boilerplate for Github.com Repository by japanese ( or simple english )
+* GitHub Repository Boilerplate by japanese ( or simple english )
+* Reuse friendly files for github repository
 * Tips for Github.com
 
 ## Setting policy ( maybe all time as much as possible )
