@@ -17,7 +17,7 @@
 
 * github用の短縮URLを生成、ホスティングしてくれます
 
-## [GitHub Pages Basics](https://help.github.com/categories/github-pages-basics/)
+## [GitHub Pages](https://pages.github.com/)
 
 * リポジトリルートの docs フォルダ以下を Web ページとしてホスティングしてくれます
 * e.g. [GitHub Repository Boilerplate for Japanese](https://officel.github.io/ghrb-jp/)
