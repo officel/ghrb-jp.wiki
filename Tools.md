@@ -13,6 +13,10 @@
 
 * リポジトリにするほどでもないコードの断片をホスティングしてくれます
 
+## [git.io](https://git.io/)
+
+* github用の短縮URLを生成、ホスティングしてくれます
+
 ## [GitHub Pages Basics](https://help.github.com/categories/github-pages-basics/)
 
 * リポジトリルートの docs フォルダ以下を Web ページとしてホスティングしてくれます
