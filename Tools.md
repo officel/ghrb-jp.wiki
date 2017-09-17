@@ -9,6 +9,10 @@
 * git + hub = github
 * git と github を便利に使えるCLIツール
 
+## [Gist](https://gist.github.com/)
+
+* リポジトリにするほどでもないコードの断片をホスティングしてくれます
+
 ## [GitHub Pages Basics](https://help.github.com/categories/github-pages-basics/)
 
 * リポジトリルートの docs フォルダ以下を Web ページとしてホスティングしてくれます
