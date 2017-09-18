@@ -16,3 +16,12 @@
 
 * 公式コンサル等。旧トレーニング？
 * 旧ホワイトペーパーの行方がわからない。。。
+
+### [GitHub Help](https://help.github.com/)
+
+* フッタにリンクあるやで。。
+
+### [GitHub Guides](https://guides.github.com/)
+
+* [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) はよく見る
+
