@@ -25,3 +25,8 @@
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/) はよく見る
 
+
+### [Emoji cheat sheet for GitHub, Basecamp and other services](https://www.webpagefx.com/tools/emoji-cheat-sheet/)
+
+* マークダウンやISSUE中で使える絵文字のリスト
+
